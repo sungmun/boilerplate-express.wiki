@@ -1,5 +1,3 @@
-# base-code-format
-
 기본적인 base브랜치에서 code format기능을 추가한 브랜치이다. 기본적인 code format 기능은 prettier를 이용히여 사용을한다.
 
 ## Technology stack
