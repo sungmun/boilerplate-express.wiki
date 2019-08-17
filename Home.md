@@ -10,3 +10,4 @@ branch는 크게 2개의 분류를 따르도록하는데, base branch와 typescr
 
 - [base](/sungmun/boilerplate-express/wiki/base)
   - [code-format](/sungmun/boilerplate-express/wiki/base-code-format)
+  - [project-structure](/sungmun/boilerplate-express/wiki/base-project-structure)
