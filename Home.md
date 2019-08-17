@@ -9,4 +9,4 @@ branch는 크게 2개의 분류를 따르도록하는데, base branch와 typescr
 ## 현재 완성이된 브랜치
 
 - [base](https://github.com/sungmun/boilerplate-express/wiki/base)
-  - code-format
+  - [code-format](https://github.com/sungmun/boilerplate-express/wiki/base-code-format)
