@@ -1,5 +1,3 @@
-# Base
-
 base 브랜치는 Boilerplate의 가장 기본이 되는 브랜치로 ES6을 기본으로 하는 Boilerplate는 전부 사용을 하는 브랜치이다. 
 
 ## Technology stack
