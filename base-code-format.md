@@ -12,7 +12,6 @@
 - airbnb-config-base
 - prettier-eslint
 
----
 ## 제약조건
 
 **주의**이 브랜치는 vscode에 최적화되있는 브랜치입니다. vscode의 Extensions을 이용하여 코드 포맷팅을 합니다.
